@@ -1,23 +1,36 @@
-[![Mountain sunset](https://raw.githubusercontent.com/babli-1234/babli-1234.github.io/main/dusk.svg)](https://babli-1234.github.io/)
+[![Connecting engineering, technology, business and finance](https://raw.githubusercontent.com/preetiparimitabehera/preetiparimitabehera.github.io/main/bridge.png)](https://preetiparimitabehera.github.io/)
 
-# Hi, I’m Preeti Parimita Behera.
+# Preeti Parimita Behera
 
-**MBA student at RCM Bengaluru · Web developer**  
-[Visit my portfolio ↗](https://babli-1234.github.io/) · [Explore my repositories](https://github.com/babli-1234?tab=repositories)
+**MBA student at RCM Bengaluru · Web developer · Finance & business analytics**
 
-I build web applications and study how businesses make decisions. In my first year of MBA studies, I’m bringing those interests together through **BankScope**, a team project that helps investors compare Indian banks.
+[Explore my portfolio ↗](https://preetiparimitabehera.github.io/) · [Browse my repositories](https://github.com/preetiparimitabehera/?tab=repositories)
 
-### 01 / Selected work
+### 01 / About me
+
+I started with civil engineering drawings, moved into software development and now study how businesses make decisions. At RCM Bengaluru, I’m combining my first-year MBA coursework with hands-on projects in finance and analytics.
+
+My team’s project, **BankScope**, grew from a question we wanted to answer. When a bank’s profits rise, is it also becoming more efficient? We built a dashboard to compare Indian banks across financial years.
+
+### 02 / Education
+
+| Programme | Institution | Period |
+| --- | --- | --- |
+| MBA | RCM Bengaluru | First year |
+| B.Tech in Computer Science and Engineering | Trident Academy of Technology | 2023–2026 |
+| Diploma in Civil Engineering | Government Polytechnic, Bhubaneswar | 2020–2023 |
+
+### 03 / Selected work
 
 | Project | What it does |
 | --- | --- |
-| **BankScope** | Compares bank efficiency, earnings and liquidity across financial years. |
+| **BankScope** | Compares operating efficiency, earnings and liquidity across Indian banks. |
 | **Enzo AI Mock Interview** | Generates practice questions and gives candidates feedback. |
 | **Social media app** | Lets people sign in, share posts and interact. |
 | **C++ converter** | Converts units and values. |
 
-### 02 / Skills
+### 04 / Skills
 
 **Development** · Java, React, Angular, Node.js, MySQL, MongoDB  
 **Design** · Figma, responsive web design, AutoCAD  
-**Finance** · Annual report analysis and bank comparisons
+**Analysis** · Excel, financial ratios, annual reports
